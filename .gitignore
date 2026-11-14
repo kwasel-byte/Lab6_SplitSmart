@@ -2,3 +2,5 @@
 .DS_Store
 .env
 *.log
+node_modules
+prototype/prisma/dev.db

@@ -1,0 +1,30 @@
+{
+  "name": "lab6_splitsmart",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kwasel-byte/Lab6_SplitSmart.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kwasel-byte/Lab6_SplitSmart/issues"
+  },
+  "homepage": "https://github.com/kwasel-byte/Lab6_SplitSmart#readme",
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "prisma": "^8.0.0-rc.33",
+    "vitest": "^5.1.0"
+  }
+}
